@@ -1,0 +1,1 @@
+SELECT g.genreid, g.name AS genre_name, COUNT(t.trackid) AS song_count FROM Genres g LEFT JOIN Tracks t ON g.genreid = t.genreid GROUP BY g.genreid, g.name HAVING COUNT(t.trackid) > 100 ORDER BY song_count DESC;
