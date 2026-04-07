@@ -1,0 +1,1 @@
+SELECT COUNT(DISTINCT customerid) AS total_customers, customerid, firstname, lastname, company FROM Customers GROUP BY customerid, firstname, lastname, company ORDER BY customerid;
