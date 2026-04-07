@@ -1,0 +1,1 @@
+SELECT MIN(unitprice) AS min_price, t.trackid, t.name AS track_name FROM Tracks t ORDER BY t.unitprice ASC LIMIT 1;
